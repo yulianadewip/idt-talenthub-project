@@ -80,32 +80,48 @@ export default function Registrasi() {
       {/* Left Panel Showcase */}
       <div className="auth-showcase-panel">
         <div className="auth-showcase-overlay">
-          <div className="auth-brand-badge">
-            <img src="/logo-stp.png" alt="Solo Technopark" className="auth-logo-img" />
-            <span>TalentHub STP</span>
+          {/* Top Brand Header */}
+          <div className="auth-showcase-top">
+            <div className="auth-brand-badge">
+              <img src="/logo-stp.png" alt="Solo Technopark" className="auth-logo-img" />
+              <span>TalentHub STP</span>
+            </div>
+            <span className="auth-pill-tag">Kawasan Sains & Teknologi</span>
           </div>
 
+          {/* Main Visual & Text Showcase */}
           <div className="auth-showcase-content">
-            <span className="auth-pill-tag">Gabung Bersama Kami</span>
-            <h2 className="auth-showcase-title">
-              Mulai Langkah Karir Profesional Anda di Ekosistem Solo Technopark
-            </h2>
-            <p className="auth-showcase-desc">
-              Daftarkan diri Anda untuk terhubung langsung dengan ratusan lowongan kerja dari instansi BUMN, multinasional, dan startup terkemuka.
-            </p>
+            <div className="auth-text-header">
+              <h2 className="auth-showcase-title">
+                Mulai Karir Profesional Anda Bersama Solo Technopark
+              </h2>
+              <p className="auth-showcase-desc">
+                Daftarkan diri Anda untuk akses ratusan lowongan kerja BUMN, perusahaan multinasional, dan pelatihan kejuruan terstandar.
+              </p>
+            </div>
 
-            <div className="auth-feature-list">
-              <div className="auth-feature-item">
-                <CheckCircle size={18} className="feat-icon" />
-                <span>Pembuatan CV & Profil Talenta Terverifikasi</span>
+            {/* Prominent STP Image Hero with Floating Badges */}
+            <div className="auth-stp-visual-wrapper">
+              <img
+                src="/stp-image.png"
+                alt="Kawasan Solo Technopark"
+                className="auth-stp-img"
+              />
+
+              <div className="auth-float-pill float-pill-left">
+                <CheckCircle size={15} className="float-pill-icon" />
+                <div>
+                  <strong>250+ Mitra Industri</strong>
+                  <small>BUMN & Multinasional</small>
+                </div>
               </div>
-              <div className="auth-feature-item">
-                <CheckCircle size={18} className="feat-icon" />
-                <span>Akses Pelatihan & Uji Kompetensi Kejuruan</span>
-              </div>
-              <div className="auth-feature-item">
-                <CheckCircle size={18} className="feat-icon" />
-                <span>Notifikasi Karir Cerdas Sesuai Minat & Lokasi</span>
+
+              <div className="auth-float-pill float-pill-right">
+                <CheckCircle size={15} className="float-pill-icon" />
+                <div>
+                  <strong>Sertifikasi Resmi</strong>
+                  <small>Standar Industri Global</small>
+                </div>
               </div>
             </div>
           </div>

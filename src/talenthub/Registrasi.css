@@ -1,1 +1,217 @@
 @import "./Login.css";
+
+/* Showcase Panel Customizations for Registrasi */
+.auth-showcase-panel .auth-showcase-overlay {
+  padding: 36px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+}
+
+.auth-showcase-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.auth-showcase-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: auto 0;
+  width: 100%;
+}
+
+.auth-text-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 520px;
+}
+
+.auth-showcase-title {
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.25;
+}
+
+.auth-showcase-desc {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #CBD5E1;
+}
+
+/* Prominent STP Image Showcase Graphic */
+.auth-stp-visual-wrapper {
+  width: 100%;
+  max-width: 520px;
+  margin: 12px auto 6px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Ambient dynamic back-glow */
+.auth-stp-visual-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 85%;
+  height: 75%;
+  background: radial-gradient(circle, rgba(217, 169, 26, 0.28) 0%, rgba(25, 63, 122, 0.2) 50%, transparent 75%);
+  border-radius: 50%;
+  filter: blur(32px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.auth-stp-img {
+  width: 100%;
+  height: auto;
+  max-height: 330px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 36px rgba(0, 0, 0, 0.5));
+  position: relative;
+  z-index: 1;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
+  animation: stpFloatAnim 5s ease-in-out infinite alternate;
+}
+
+.auth-stp-img:hover {
+  transform: scale(1.03) translateY(-6px);
+  filter: drop-shadow(0 20px 40px rgba(217, 169, 26, 0.35));
+}
+
+@keyframes stpFloatAnim {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Floating Badges */
+.auth-float-pill {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 2;
+  color: #0F172A;
+  animation: floatPillAnim 3.5s ease-in-out infinite alternate;
+}
+
+.float-pill-left {
+  top: 12%;
+  left: -8px;
+}
+
+.float-pill-right {
+  bottom: 8%;
+  right: -8px;
+  animation-delay: 1.8s;
+}
+
+.float-pill-icon {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.auth-float-pill strong {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.auth-float-pill small {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+@keyframes floatPillAnim {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-6px);
+  }
+}
+
+/* Right Form Panel Spacing & Proportions */
+.auth-form-panel {
+  padding: 24px 28px;
+  overflow-y: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card-container {
+  max-width: 460px;
+  gap: 16px;
+}
+
+.auth-header-text {
+  gap: 4px;
+}
+
+.auth-main-title {
+  font-size: 1.65rem;
+}
+
+.auth-sub-desc {
+  font-size: 0.86rem;
+}
+
+.auth-inner-form {
+  gap: 14px;
+}
+
+.auth-field-group {
+  gap: 5px;
+}
+
+.auth-input-wrapper input {
+  padding: 10px 40px 10px 42px;
+  font-size: 0.9rem;
+}
+
+.btn-auth-submit {
+  padding: 12px;
+  margin-top: 2px;
+}
+
+.auth-social-buttons {
+  gap: 10px;
+}
+
+.btn-social-item {
+  padding: 8px;
+}
+
+.auth-footer-prompt {
+  margin-top: 4px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1100px) {
+  .float-pill-left {
+    left: 0;
+  }
+  .float-pill-right {
+    right: 0;
+  }
+}
