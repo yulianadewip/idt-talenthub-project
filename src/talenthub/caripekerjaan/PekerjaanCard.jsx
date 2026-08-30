@@ -38,6 +38,11 @@ export default function PekerjaanCard({ jobs = [], onResetFilters }) {
 
   const handleApply = (e, job) => {
     e.stopPropagation();
+    const user = localStorage.getItem("stp_user");
+    if (!user) {
+      navigate("/login");
+      return;
+    }
     setSelectedJob(job);
     setIsModalOpen(true);
   };

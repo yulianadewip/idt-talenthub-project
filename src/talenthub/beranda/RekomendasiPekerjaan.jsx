@@ -40,6 +40,11 @@ export default function RekomendasiPekerjaan() {
 
   const handleApplyClick = (e, job) => {
     e.stopPropagation();
+    const user = localStorage.getItem("stp_user");
+    if (!user) {
+      navigate("/login");
+      return;
+    }
     setSelectedJob(job);
     setIsModalOpen(true);
   };

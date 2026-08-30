@@ -106,7 +106,7 @@ export default function KontakKami() {
                 <div className="card-icon-circle">
                   <MapPin size={24} />
                 </div>
-                <h3>Alamat Kampus</h3>
+                <h3>Alamat</h3>
                 <p>
                   Kawasan Sains dan Teknologi - Solo Technopark,<br />
                   Jl. Ki Hajar Dewantara No.19, Jebres, Kota Surakarta 57126
@@ -120,7 +120,7 @@ export default function KontakKami() {
                 <h3>Telepon & WhatsApp</h3>
                 <p>
                   Senin - Jumat (08:00 - 16:00 WIB)<br />
-                  <strong>(+62) 271 666662</strong> / <strong>0812-3456-7890</strong>
+                  <strong>(+62) 271 6666666</strong> / <strong>0812-3444-7777</strong>
                 </p>
               </div>
 

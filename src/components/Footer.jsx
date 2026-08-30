@@ -59,7 +59,6 @@ export default function Footer() {
             <li><Link to="/caripekerjaan">Cari Lowongan Kerja</Link></li>
             <li><Link to="/tentang">Tentang Solo Technopark</Link></li>
             <li><Link to="/kontak">Hubungi Kami</Link></li>
-            <li><Link to="/profil">Profil & Portofolio</Link></li>
           </ul>
         </div>
 
@@ -67,26 +66,22 @@ export default function Footer() {
         <div className="footer-col">
           <h4 className="footer-heading">Ekosistem STP</h4>
           <ul className="footer-links-list">
-            <li><a href="#etraining">e-Training & Sertifikasi</a></li>
-            <li><Link to="/caripekerjaan">Talent Hub IDT</Link></li>
-            <li><a href="#ecommerce">e-Commerce UMKM Solo</a></li>
-            <li><a href="#metaverse">Metaverse & AI Lab</a></li>
-            <li><a href="#inkubasi">Inkubasi Startup & Riset</a></li>
+            <li><a href="#etraining">E-Training</a></li>
+            <li><Link to="/caripekerjaan">TalentHub IDT</Link></li>
+            <li><a href="#ecommerce">E-Commerce</a></li>
+            <li><a href="#metaverse">Metaverse</a></li>
           </ul>
         </div>
 
         {/* Kolom 4: Newsletter & Kontak */}
         <div className="footer-col footer-col-contact">
           <h4 className="footer-heading">Dapatkan Info Lowongan</h4>
-          <p className="footer-newsletter-text">
-            Berlangganan buletin berkala info lowongan terbaru dan pelatihan teknologi langsung di email Anda.
-          </p>
 
           <form className="footer-newsletter-form" onSubmit={handleSubscribe}>
             <input 
               type="email" 
               placeholder="Masukkan email Anda..." 
-              value={email}
+              value={email} 
               onChange={(e) => setEmail(e.target.value)}
               required 
             />
@@ -103,7 +98,7 @@ export default function Footer() {
 
           <div className="footer-contact-mini">
             <p><i data-feather="map-pin"></i> Jl. Ki Hajar Dewantara No.19, Jebres, Surakarta</p>
-            <p><i data-feather="phone"></i> (+62) 271 666662</p>
+            <p><i data-feather="phone"></i> (+62) 271 6666666</p>
             <p><i data-feather="mail"></i> info.solotechnopark@gmail.com</p>
           </div>
         </div>

@@ -92,6 +92,15 @@ export default function DetailPekerjaan({ jobs }) {
     (c) => c.perusahaan.toLowerCase() === job.perusahaan.toLowerCase()
   );
 
+  const handleApplyClick = () => {
+    const user = localStorage.getItem("stp_user");
+    if (!user) {
+      navigate("/login");
+      return;
+    }
+    setModalOpen(true);
+  };
+
   return (
     <div className="detail-page-layout">
       <Navbar />
@@ -182,7 +191,7 @@ export default function DetailPekerjaan({ jobs }) {
                     <Clock size={15} />
                     <span>Batas Pendaftaran: <strong>{job.deadline}</strong> ({job.recruiterLastAccess})</span>
                   </div>
-                  <button className="btn-primary-apply" onClick={() => setModalOpen(true)}>
+                  <button className="btn-primary-apply" onClick={handleApplyClick}>
                     Lamar Cepat Sekarang
                   </button>
                 </div>
