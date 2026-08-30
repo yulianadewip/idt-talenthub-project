@@ -1,0 +1,82 @@
+[
+  {
+    "id": "j1",
+    "logoUrl": "/logo-figma.jpg",
+    "perusahaan": "Figma",
+    "companyVerified": "true",
+    "rating": {
+      "score": 4.9,
+      "reviews": "5.425"
+    },
+    "industri": "UI/UX & Product Design",
+    "karyawan": "1.000 - 5.000 Karyawan",
+    "deskripsi": "Figma adalah platform desain antarmuka berbasis cloud terkemuka di dunia. Figma memungkinkan desainer, insinyur, dan manajer produk berkolaborasi secara real-time untuk menciptakan pengalaman digital kelas dunia.",
+    "link": "https://www.figma.com",
+    "alamat": "San Francisco, CA & Remote Hub Asia",
+    "website": "www.figma.com"
+  },
+  {
+    "id": "j2",
+    "logoUrl": "/logo-google.jpg",
+    "perusahaan": "Google Inc",
+    "companyVerified": "true",
+    "rating": {
+      "score": 4.8,
+      "reviews": "12.890"
+    },
+    "industri": "Teknologi & Artificial Intelligence",
+    "karyawan": "100.000+ Karyawan",
+    "deskripsi": "Google adalah perusahaan teknologi global yang berfokus pada pengorganisasian informasi dunia agar dapat diakses dan bermanfaat bagi semua orang. Memimpin inovasi dalam Search, Cloud, Android, dan AI.",
+    "link": "https://www.google.com",
+    "alamat": "Mountain View, CA & Google Indonesia, Jakarta",
+    "website": "careers.google.com"
+  },
+  {
+    "id": "j3",
+    "logoUrl": "/logo-stp.png",
+    "perusahaan": "Solo Technopark",
+    "companyVerified": "true",
+    "rating": {
+      "score": 4.9,
+      "reviews": "3.120"
+    },
+    "industri": "Pusat Inovasi & Vokasi Teknologi",
+    "karyawan": "100 - 250 Karyawan",
+    "deskripsi": "Solo Technopark (STP) merupakan pusat inovasi dan vokasi sains & teknologi di Surakarta yang berfokus pada pengembangan talenta digital, inkubasi bisnis startup, manufaktur modern, dan teknologi metaverse.",
+    "link": "https://solotechnopark.id",
+    "alamat": "Jl. Ki Hajar Dewantara No.19, Jebres, Surakarta",
+    "website": "solotechnopark.id"
+  },
+  {
+    "id": "j4",
+    "logoUrl": "/logo-livin.jpg",
+    "perusahaan": "Bank Mandiri (Livin')",
+    "companyVerified": "true",
+    "rating": {
+      "score": 4.7,
+      "reviews": "8.340"
+    },
+    "industri": "Financial Technology & Perbankan",
+    "karyawan": "10.000+ Karyawan",
+    "deskripsi": "Bank Mandiri melalui super-app Livin' menghadirkan transformasi perbankan digital terdepan di Indonesia dengan ekosistem finansial dan gaya hidup digital terintegrasi bagi jutaan nasabah.",
+    "link": "https://bankmandiri.co.id",
+    "alamat": "Plaza Mandiri, Jl. Gatot Subroto, Jakarta Selatan",
+    "website": "bankmandiri.co.id"
+  },
+  {
+    "id": "j5",
+    "logoUrl": "/logo-pemkot-surakarta.png",
+    "perusahaan": "Diskominfo Surakarta",
+    "companyVerified": "true",
+    "rating": {
+      "score": 4.8,
+      "reviews": "1.450"
+    },
+    "industri": "Pemerintahan & Layanan Publik Digital",
+    "karyawan": "500 - 1.000 Karyawan",
+    "deskripsi": "Dinas Komunikasi, Informatika, Statistik dan Persandian Kota Surakarta memimpin inisiatif Solo Smart City, transformasi tata kelola pemerintahan digital, dan keamanan siber daerah.",
+    "link": "https://surakarta.go.id",
+    "alamat": "Balaikota Surakarta, Jl. Jend. Sudirman No.2, Surakarta",
+    "website": "surakarta.go.id"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "softwareengineer", "nama": "Software & IT", "jumlah": 14, "icon": "cpu", "industri": "teknologi" },
+  { "id": "desaincreative", "nama": "Desain Kreatif", "jumlah": 10, "icon": "pen-tool", "industri": "industri kreatif" },
+  { "id": "financialeconomic", "nama": "Keuangan & Bisnis", "jumlah": 8, "icon": "dollar-sign", "industri": "keuangan" },
+  { "id": "contentwriter", "nama": "Media & Konten", "jumlah": 7, "icon": "edit-3", "industri": "industri kreatif" },
+  { "id": "administrative", "nama": "Administrasi & HR", "jumlah": 6, "icon": "file-text", "industri": "administrasi" },
+  { "id": "construction", "nama": "Teknik & Konstruksi", "jumlah": 5, "icon": "tool", "industri": "konstruksi" },
+  { "id": "realestate", "nama": "Properti & Real Estate", "jumlah": 4, "icon": "home", "industri": "properti" },
+  { "id": "manufacturing", "nama": "Manufaktur & Logistik", "jumlah": 6, "icon": "settings", "industri": "manufaktur" }
+]

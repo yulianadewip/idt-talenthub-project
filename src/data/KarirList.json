@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nama": "Tasya R.A",
+    "posisi": "Graphic Design",
+    "foto": "tasya.jpg",
+    "deskripsi": "Lowongannya bener-bener relevan, nggak perlu scroll ribuan yang gak nyambung."
+  },
+  {
+    "id": 2,
+    "nama": "Albert Flores",
+    "posisi": "Cloud Engineer",
+    "foto": "albert.jpg",
+    "deskripsi": "Sebagai fresh graduate, syaa menemukan banyak lowongan relevan di Talent Hub IDT"
+  },
+  {
+    "id": 3,
+    "nama": "Kevin S.J",
+    "posisi": "Fullstack Dev",
+    "foto": "kevin.jpg",
+    "deskripsi": "Banyak lowongan yang sesuai dengan skill saya, dan semua perusahaan jelas kredibel"
+  },
+  {
+    "id": 4,
+    "nama": "Nathalie",
+    "posisi": "Data Scientist",
+    "foto": "natalie.jpg",
+    "deskripsi": "Berkat rekomendasi dari sistem Talent Hub, aku nemu kerja yang pas banget"
+  },
+  {
+    "id": 5,
+    "nama": "Tasya R.A",
+    "posisi": "Graphic Design",
+    "foto": "tasya.jpg",
+    "deskripsi": "Lowongannya bener-bener relevan, nggak perlu scroll ribuan yang gak nyambung."
+  },
+  {
+    "id": 6,
+    "nama": "Albert Flores",
+    "posisi": "Cloud Engineer",
+    "foto": "albert.jpg",
+    "deskripsi": "Sebagai fresh graduate, syaa menemukan banyak lowongan relevan di Talent Hub IDT"
+  },
+  {
+    "id": 7,
+    "nama": "Kevin S.J",
+    "posisi": "Fullstack Dev",
+    "foto": "kevin.jpg",
+    "deskripsi": "Banyak lowongan yang sesuai dengan skill saya, dan semua perusahaan jelas kredibel"
+  },
+  {
+    "id": 8,
+    "nama": "Nathalie",
+    "posisi": "Data Scientist",
+    "foto": "natalie.jpg",
+    "deskripsi": "Berkat rekomendasi dari sistem Talent Hub, aku nemu kerja yang pas banget"
+  }
+]

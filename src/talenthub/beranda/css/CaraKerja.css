@@ -1,0 +1,108 @@
+/* Cara Kerja Section */
+.section-cara-kerja {
+  padding: 85px 24px;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border);
+}
+
+.cara-kerja-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  position: relative;
+}
+
+.step-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 28px 32px;
+  text-align: center;
+  position: relative;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--primary);
+}
+
+.step-card.featured {
+  border-color: rgba(25, 63, 122, 0.3);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F6F9FD 100%);
+}
+
+.step-number-badge {
+  position: absolute;
+  top: -16px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 4px 14px;
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 12px rgba(217, 169, 26, 0.4);
+}
+
+.step-icon-hexagon {
+  width: 76px;
+  height: 76px;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  transition: var(--transition);
+}
+
+.step-icon-hexagon i,
+.step-icon-hexagon svg {
+  width: 32px;
+  height: 32px;
+  stroke: var(--primary);
+  stroke-width: 2;
+  transition: var(--transition);
+}
+
+.step-card:hover .step-icon-hexagon {
+  background: var(--primary);
+  color: #FFFFFF;
+  transform: rotate(6deg) scale(1.05);
+}
+
+.step-card:hover .step-icon-hexagon i,
+.step-card:hover .step-icon-hexagon svg {
+  stroke: #FFFFFF;
+}
+
+.step-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.step-description {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 868px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

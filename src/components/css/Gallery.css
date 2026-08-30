@@ -1,0 +1,143 @@
+.galeri-section {
+  width: 100%;
+  background-color: #fff;
+}
+
+.galeri-section {
+  justify-content: center;
+  align-items: center;
+  margin-left: 0;
+}
+
+/* Grid utama */
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 1rem;
+  max-width: 1440px;
+  padding:  1rem;
+  align-items: start;
+}
+
+/* Kolom */
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Gambar default */
+.col img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Ukuran gambar */
+.img-small {
+  height: 120px;
+}
+
+.img-medium {
+  height: 250px;
+}
+
+.img-large {
+  height: 340px;
+}
+
+/* Teks di tengah grid */
+.galeri-text-inline {
+  grid-column: 4 / span 2;
+  text-align: center;
+  margin-top: -14rem;
+  z-index: 1;
+}
+
+.galeri-text-inline .tag {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background-color: #e0f0ff;
+  color: #1d4ed8;
+  margin-bottom: 0.5rem;
+}
+
+.galeri-text-inline h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.4;
+}
+
+/* Tablet: 4 kolom */
+@media (max-width: 1024px) {
+  .galeri-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .img-small {
+    height: 90px;
+  }
+
+  .img-medium {
+    height: 180px;
+  }
+
+  .img-large {
+    height: 260px;
+  }
+
+  .galeri-text-inline {
+    grid-column: 2 / span 2;
+    margin-top: -14rem;
+  }
+}
+
+/* Mobile landscape: 3 kolom */
+@media (max-width: 768px) {
+  .galeri-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galeri-text-inline {
+    grid-column: 2 / span 1;
+    margin-top: -14rem;
+  }
+}
+
+/* Mobile portrait: 2 kolom */
+@media (max-width: 640px) {
+  .galeri-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .img-small {
+    height: 70px;
+  }
+
+  .img-medium {
+    height: 130px;
+  }
+
+  .img-large {
+    height: 190px;
+  }
+
+  .galeri-text-inline {
+    grid-column: 1 / span 2;
+    margin-top: -14rem;
+  }
+
+  .galeri-text-inline {
+    display: flex;
+    background-color: blue;
+  }
+  .galeri-text-inline h2 {
+    width: auto;
+    font-size: 3rem;
+  }
+}

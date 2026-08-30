@@ -1,0 +1,317 @@
+[
+  {
+    "id": "j1",
+    "level": "Senior Level",
+    "industri": "industri kreatif",
+    "posisi": "Sr. UI/UX Product Designer",
+    "perusahaan": "Figma",
+    "companyVerified": true,
+    "logoUrl": "/logo-figma.jpg",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Remote",
+    "lokasi": "Surakarta",
+    "minimal_pendidikan": "S1 / D4",
+    "gaji": "Rp 12 - 18 Juta",
+    "deadline": "2026-09-30",
+    "recruiterLastAccess": "Aktif 5 menit lalu",
+    "detail": {
+      "deskripsi": [
+        "Merancang antarmuka pengguna (UI) dan alur pengalaman pengguna (UX) yang intuitif untuk produk web & mobile berskala global.",
+        "Melakukan user research, usability testing, dan memetakan user journey map secara berkala.",
+        "Mengembangkan dan mengelola design system yang konsisten dan mudah diimplementasikan oleh tim engineer.",
+        "Berkolaborasi erat dengan Product Manager dan Frontend Engineers dalam iterasi fitur secara berkala."
+      ],
+      "kualifikasi": [
+        "Pengalaman minimal 3 tahun sebagai UI/UX atau Product Designer.",
+        "Portofolio desain yang kuat menunjukkan proses berpikir dan pemecahan masalah UX.",
+        "Kemahiran tinggi dalam Figma, FigJam, auto-layout, components, dan prototyping.",
+        "Pemahaman dasar HTML/CSS dan batasan teknis platform web/mobile."
+      ],
+      "nilai_tambah": [
+        "Pengalaman bekerja di lingkungan remote atau perusahaan teknologi multinasional.",
+        "Keahlian dalam micro-interactions dan motion design."
+      ],
+      "penempatan": "Remote (Solo Hub / Fleksibel Seluruh Indonesia)"
+    },
+    "benefit_perusahaan": [
+      "Gaji Kompetitif",
+      "Asuransi Kesehatan Lengkap (Keluarga)",
+      "Tunjangan Kerja Remote & Laptop",
+      "Subsidi Kursus & Sertifikasi",
+      "Jatah Cuti Tahunan 18 Hari",
+      "Flexible Working Hours"
+    ]
+  },
+  {
+    "id": "j2",
+    "level": "Mid Level",
+    "industri": "teknologi",
+    "posisi": "Fullstack Software Engineer",
+    "perusahaan": "Google Inc",
+    "companyVerified": true,
+    "logoUrl": "/logo-google.jpg",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Hybrid",
+    "lokasi": "Yogyakarta",
+    "minimal_pendidikan": "S1 Ilmu Komputer / Setara",
+    "gaji": "Rp 18 - 25 Juta",
+    "deadline": "2026-10-15",
+    "recruiterLastAccess": "Aktif 1 jam lalu",
+    "detail": {
+      "deskripsi": [
+        "Membangun dan mengembangkan layanan backend scalable menggunakan Node.js/Go serta frontend modern dengan React.js.",
+        "Merancang arsitektur API RESTful dan GraphQL berkinerja tinggi serta aman.",
+        "Mengoptimalkan database query (PostgreSQL & NoSQL) dan caching (Redis).",
+        "Menerapkan best practice CI/CD pipelines dan containerization (Docker, Kubernetes)."
+      ],
+      "kualifikasi": [
+        "Pengalaman 2-4 tahun dalam software engineering (React / TypeScript / Node.js).",
+        "Memahami konsep Clean Architecture, unit test, dan automated testing.",
+        "Familiar dengan arsitektur cloud (Google Cloud Platform / AWS)."
+      ],
+      "nilai_tambah": [
+        "Pengalaman dengan microservices dan event-driven architecture.",
+        "Pernah berkontribusi pada proyek open-source."
+      ],
+      "penempatan": "Yogyakarta Technology Center & Hybrid Solo"
+    },
+    "benefit_perusahaan": [
+      "Bonus Kinerja Tahunan",
+      "Makan Siang & Snack Disediakan",
+      "Asuransi Rawat Inap & Jalan",
+      "Gym & Wellness Allowance",
+      "Program Mentoring Langsung dari Staff Engineer"
+    ]
+  },
+  {
+    "id": "j3",
+    "level": "Entry Level",
+    "industri": "teknologi",
+    "posisi": "Junior Frontend Developer",
+    "perusahaan": "Solo Technopark",
+    "companyVerified": true,
+    "logoUrl": "/logo-stp.png",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Onsite",
+    "lokasi": "Surakarta",
+    "minimal_pendidikan": "D3 / S1 / Freshgrad",
+    "gaji": "Rp 5 - 8 Juta",
+    "deadline": "2026-09-20",
+    "recruiterLastAccess": "Aktif hari ini",
+    "detail": {
+      "deskripsi": [
+        "Mengimplementasikan desain antarmuka ke dalam kode HTML, CSS, dan React yang responsif dan pixel-perfect.",
+        "Mengintegrasikan REST API backend ke dalam komponen web frontend.",
+        "Memperbaiki bug UI dan memastikan kompatibilitas lintas browser.",
+        "Mengikuti pelatihan vokasi teknologi lanjutan di lingkungan Solo Technopark."
+      ],
+      "kualifikasi": [
+        "Fresh graduate atau pengalaman kerja < 1 tahun di bidang frontend web development.",
+        "Menguasai dasar JavaScript (ES6+), React.js, HTML5, dan CSS modern.",
+        "Memahami penggunaan Git untuk kolaborasi tim."
+      ],
+      "nilai_tambah": [
+        "Pernah mengikuti pelatihan/bootcamp di Solo Technopark.",
+        "Memiliki portofolio proyek web live yang dapat diuji."
+      ],
+      "penempatan": "Kawasan Sains dan Teknologi Solo Technopark, Jebres, Surakarta"
+    },
+    "benefit_perusahaan": [
+      "Akses Fasilitas Co-working & Lab STP",
+      "Sertifikasi Industri Gratis",
+      "BPJS Ketenagakerjaan & Kesehatan",
+      "Koneksi Ekosistem Startup Solo Technopark"
+    ]
+  },
+  {
+    "id": "j4",
+    "level": "Mid Level",
+    "industri": "keuangan",
+    "posisi": "Financial Data Analyst",
+    "perusahaan": "Bank Mandiri (Livin')",
+    "companyVerified": true,
+    "logoUrl": "/logo-livin.jpg",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Hybrid",
+    "lokasi": "Surakarta",
+    "minimal_pendidikan": "S1 Statistik / Akuntansi / TI",
+    "gaji": "Rp 9 - 14 Juta",
+    "deadline": "2026-10-01",
+    "recruiterLastAccess": "Aktif 2 jam lalu",
+    "detail": {
+      "deskripsi": [
+        "Menganalisis pola transaksi dan perilaku pengguna pada platform digital banking Livin'.",
+        "Menyusun dashboard visual interaktif menggunakan Tableau / PowerBI untuk kebutuhan manajemen.",
+        "Melakukan data modeling statistik dan forecasting performa produk perbankan.",
+        "Bekerja sama dengan tim fraud detection untuk mitigasi risiko keuangan."
+      ],
+      "kualifikasi": [
+        "Pengalaman minimal 2 tahun di bidang data analytics atau data science.",
+        "Kemahiran SQL tingkat lanjut dan Python/R untuk analisis data.",
+        "Pemikiran analitis yang tajam dan kemampuan data storytelling."
+      ],
+      "nilai_tambah": [
+        "Pemahaman regulasi perbankan OJK/BI.",
+        "Sertifikasi Data Analytics (Google/IBM/Microsoft)."
+      ],
+      "penempatan": "Kantor Wilayah Solo Raya & Hybrid"
+    },
+    "benefit_perusahaan": [
+      "THR & Bonus 2x Setahun",
+      "Asuransi Kesehatan Kelas 1 Mandiri Inhealth",
+      "Tunjangan Hari Raya & Kompensasi Transportasi",
+      "Kredit Pemilikan Rumah (KPR) Khusus Karyawan"
+    ]
+  },
+  {
+    "id": "j5",
+    "level": "Entry Level",
+    "industri": "industri kreatif",
+    "posisi": "Creative Content Specialist",
+    "perusahaan": "Diskominfo Surakarta",
+    "companyVerified": true,
+    "logoUrl": "/logo-pemkot-surakarta.png",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Onsite",
+    "lokasi": "Surakarta",
+    "minimal_pendidikan": "D3 / S1 Komunikasi / DKV",
+    "gaji": "Rp 4.5 - 6.5 Juta",
+    "deadline": "2026-09-25",
+    "recruiterLastAccess": "Aktif 30 menit lalu",
+    "detail": {
+      "deskripsi": [
+        "Memproduksi konten visual, video reels, infografis, dan liputan berita kegiatan publik Kota Surakarta.",
+        "Mengelola media sosial resmi dan menyusun editorial plan bulanan.",
+        "Menulis copy yang menarik, edukatif, dan sesuai kaidah bahasa Indonesia yang baik.",
+        "Meliput event teknologi, pariwisata, dan budaya di lingkungan Kota Solo."
+      ],
+      "kualifikasi": [
+        "Lulusan D3/S1 jurusan DKV, Komunikasi, Jurnalistik, atau bidang terkait.",
+        "Kemahiran menggunakan Adobe Premiere, Illustrator/Photoshop, atau CapCut & Canva Pro.",
+        "Komunikatif, kreatif, dan up-to-date terhadap tren sosial media."
+      ],
+      "nilai_tambah": [
+        "Keahlian fotografi & videografi dengan kamera mirrorless.",
+        "Kandidat domisili Solo Raya lebih diutamakan."
+      ],
+      "penempatan": "Balaikota Surakarta & Solo Technopark"
+    },
+    "benefit_perusahaan": [
+      "BPJS Kesehatan & Ketenagakerjaan",
+      "Akses Liputan VIP Event Kota Solo",
+      "Peluang Menjadi Tenaga Ahli Kontrak Pemkot",
+      "Tunjangan Lembur & Seragam Resmi"
+    ]
+  },
+  {
+    "id": "j6",
+    "level": "Internship",
+    "industri": "teknologi",
+    "posisi": "Internship Flutter Mobile Dev",
+    "perusahaan": "Solo Technopark",
+    "companyVerified": true,
+    "logoUrl": "/logo-stp.png",
+    "status_kepegawaian": "Part Time",
+    "tipe_kerja": "Hybrid",
+    "lokasi": "Surakarta",
+    "minimal_pendidikan": "Mahasiswa Aktif / Freshgrad",
+    "gaji": "Rp 2 - 3.5 Juta",
+    "deadline": "2026-10-30",
+    "recruiterLastAccess": "Aktif kemarin",
+    "detail": {
+      "deskripsi": [
+        "Membantu pengembangan aplikasi mobile inovasi STP berbasis Flutter / Dart.",
+        "Menerapkan state management (Bloc / Riverpod) dan integrasi Firebase.",
+        "Mengikuti sesi mentoring mingguan dengan Senior Developer."
+      ],
+      "kualifikasi": [
+        "Mahasiswa tingkat akhir atau baru lulus SMK/D3/S1.",
+        "Pernah membuat minimal 1 aplikasi sederhana dengan Flutter.",
+        "Kemauan belajar tinggi dan disiplin target."
+      ],
+      "nilai_tambah": [
+        "Portofolio di GitHub atau aplikasi yang terunggah di Play Store."
+      ],
+      "penempatan": "Solo Technopark Tech Center"
+    },
+    "benefit_perusahaan": [
+      "Uang Saku Bulanan",
+      "Sertifikat Magang Resmi Solo Technopark",
+      "Peluang Diangkat Jadi Junior Dev Penuh Waktu"
+    ]
+  },
+  {
+    "id": "j7",
+    "level": "Senior Level",
+    "industri": "teknologi",
+    "posisi": "DevOps & Cloud Architect",
+    "perusahaan": "Google Inc",
+    "companyVerified": true,
+    "logoUrl": "/logo-google.jpg",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Remote",
+    "lokasi": "Jakarta",
+    "minimal_pendidikan": "S1 / Pengalaman Setara",
+    "gaji": "Rp 25 - 35 Juta",
+    "deadline": "2026-11-15",
+    "recruiterLastAccess": "Aktif 1 hari lalu",
+    "detail": {
+      "deskripsi": [
+        "Merancang dan memelihara infrastruktur cloud multi-region di Google Cloud Platform (GCP).",
+        "Membangun automation pipeline menggunakan Terraform, Ansible, dan GitHub Actions.",
+        "Memastikan uptime sistem 99.99% dan respon cepat insiden keamanan siber."
+      ],
+      "kualifikasi": [
+        "Pengalaman 4+ tahun dalam DevOps, SRE, atau Cloud Engineering.",
+        "Sertifikasi GCP Professional Cloud Architect atau AWS Certified Solutions Architect.",
+        "Keahlian mendalam dalam Kubernetes, Istio, Prometheus, dan Grafana."
+      ],
+      "nilai_tambah": [
+        "Pengalaman dengan zero-trust network security."
+      ],
+      "penempatan": "Remote (Indonesia)"
+    },
+    "benefit_perusahaan": [
+      "Gaji Standar Global",
+      "Stock Options / Saham Karyawan",
+      "Asuransi Internasional",
+      "Home Office Budget"
+    ]
+  },
+  {
+    "id": "j8",
+    "level": "Mid Level",
+    "industri": "teknologi",
+    "posisi": "Backend Engineer (Golang)",
+    "perusahaan": "Solo Technopark",
+    "companyVerified": true,
+    "logoUrl": "/logo-stp.png",
+    "status_kepegawaian": "Full Time",
+    "tipe_kerja": "Hybrid",
+    "lokasi": "Semarang",
+    "minimal_pendidikan": "S1 Sistem Informasi / TI",
+    "gaji": "Rp 10 - 15 Juta",
+    "deadline": "2026-10-10",
+    "recruiterLastAccess": "Aktif 3 jam lalu",
+    "detail": {
+      "deskripsi": [
+        "Mengembangkan high-throughput microservices menggunakan Go (Golang) dan gRPC.",
+        "Menulis clean code yang terdokumentasi dan teruji dengan unit/integration tests.",
+        "Mengelola arsitektur messaging queue (Kafka / RabbitMQ)."
+      ],
+      "kualifikasi": [
+        "Pengalaman 2+ tahun dengan Golang di lingkungan produksi.",
+        "Familiar dengan SQL database optimization dan Redis."
+      ],
+      "nilai_tambah": [
+        "Pengalaman dengan Docker dan Kubernetes."
+      ],
+      "penempatan": "Semarang & Solo Raya"
+    },
+    "benefit_perusahaan": [
+      "Tunjangan Relokasi / Hybrid",
+      "BPJS Lengkap",
+      "Dana Pengembangan Diri Tahunan"
+    ]
+  }
+]
